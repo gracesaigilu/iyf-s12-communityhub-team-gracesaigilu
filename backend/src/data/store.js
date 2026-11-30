@@ -1,0 +1,1 @@
+module.exports = { posts: [], users: [], nextPostId: 1 };
